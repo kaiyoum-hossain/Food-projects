@@ -1,2 +1,148 @@
 @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
  /* font-family: "Work Sans", sans-serif; */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ #hero{
+    background-image:url("../assets/hero-bg.png") ;
+    background: -o-linear-gradient(
+        0deg,
+        rgb(16, 16, 16) -19.5%,
+        rgba(16, 16, 16, 0) 100%
+    );
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   height: 915px;
+   margin-bottom: 10px;
+ }
+
+ #hero> .hero-Contant{
+    width: 685px;
+    margin:0 auto;
+  
+ }
+ .subtitle{
+     opacity: 80%;
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 38px;
+    font-family: Work Sans;
+ }
+ .title{
+     opacity: 100%;
+    color: #FFFFFF;
+     font-family: Work Sans;
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    line-height: 48px;
+ }
+
+ .description{
+    opacity: 70%;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+     font-family: Work Sans;
+ }
+ 
+ .btn{
+  text-align: center;
+    color: #FFFFFF;
+    background-color: #52C303;
+    padding: 14px 18px 14px 18px;
+    font-size: 15px;
+    font-weight: 600;
+   line-height:15px;
+   border-radius: 10px;
+   border: none;
+    font-family: Work Sans;
+
+ }
+
+ .btn-contant{
+    text-align: center;
+    margin-top: 10px;
+ }
+
+
+
+
+
+.card-box{
+    display: flex;
+    gap: 30px;
+   
+    width: 884px;
+    margin: 50px auto;
+}
+
+
+.cardSubTitle{
+opacity: 60%;
+ color: #101010;
+     text-align: center;
+     font-family: Work Sans;
+     font-size: 15px;
+     font-weight:600;
+     line-height: 30px;
+
+}
+
+.cardTitle{
+     
+    color: #101010;
+     text-align: center;
+     font-family: Work Sans;
+     font-size: 40px;
+     font-weight: bold;
+     line-height: 60px;
+}
+
+.image-box{
+    width: 100%;
+}
+
+ .pizzaText{
+text-align: center; 
+ }
+
+ .btn-pizza{
+  
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-family: Work Sans;
+     font-size: 18px;
+    font-weight: 700;
+ }
+ .cardText{
+     color: #101010;
+     text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+     font-family: Work Sans;
+ }
+.card-pg{
+    opacity: 70%;
+    margin-top: 10px;
+    text-align: center;
+        font-family: Work Sans;
+     font-size: 15px;
+    font-weight: 500;
+}
+
+ .image-box .image{
+    width: 300px;
+ }
